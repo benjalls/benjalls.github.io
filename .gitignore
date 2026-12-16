@@ -1,0 +1,11 @@
+# Arquivos do sistema e do editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.log
+
+# Rascunhos
+rascunhos/
+_*.html
