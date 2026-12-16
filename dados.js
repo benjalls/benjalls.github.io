@@ -17,9 +17,9 @@ window.KIT = {
 
   contato: {
     email: "contatobenjalls@gmail.com",
-    telefone: "+55 11 94547-5726",
-    telefoneLink: "+5511945475726",     // só dígitos, com DDI, para o link tel:
-    whatsapp: "https://wa.me/5511945475726",   // trocar se o link de WhatsApp for outro
+    telefone: "+55 11 94541-5726",
+    telefoneLink: "+5511945415726",     // só dígitos, com DDI, para o link tel:
+    whatsapp: "https://wa.me/5511945415726",   // trocar se o link de WhatsApp for outro
     instagramUrl: "https://www.instagram.com/benja.lls/",   // confirmar
     tiktokUrl: "https://www.tiktok.com/@benja.lls",   // confirmar
     instagram: "benja.lls",
